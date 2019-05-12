@@ -5,4 +5,6 @@ Postavljena tabla sa animacijom i omoguceno kretanje po istoj(i van nje :( ).
 Plan za sledecu objavu:
 * postaviti ogranicenja za kretanje 
 * ubaciti poene koji se sakupljaju
-![](https://imgur.com/a/nLx0CDp)
+
+
+![](https://github.com/MATF-RG18/RG106-spikes-3d/blob/master/screenshots/Screenshot%201.png)
