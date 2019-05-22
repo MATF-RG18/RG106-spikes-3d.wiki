@@ -17,3 +17,7 @@ Dodati poeni (coins) koji se stvaraju na nasumicnim mestima na tabli. Doradjeno 
 ## 3. Objava:
 Dodat score i doradjena figura. Plan za sledecu objavu je napraviti siljke sa bocnih strana mapa koji ce ici u nasumicnom pravcu duz x-y ose. Do kraja projekta treba napraviti i nove animacije po terenu na svakih 20 sakupljenih poena i oformiti shild koji ce negirati jedan udaren siljak.
 ![](https://github.com/MATF-RG18/RG106-spikes-3d/blob/master/screenshots/Screenshot2%20.png)
+
+## 4. Objava:
+Dodati siljci i podesena boja svih objekata. Ipsravljen Score. Ostalo je podesiti funkciju koja se tice logike igre i premestiti funkcije i boje koje se koriste u zasebne foldere. 
+![](https://github.com/MATF-RG18/RG106-spikes-3d/blob/master/screenshots/Screenshot3.png)
