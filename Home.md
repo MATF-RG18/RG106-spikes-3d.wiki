@@ -19,5 +19,8 @@ Dodat score i doradjena figura. Plan za sledecu objavu je napraviti siljke sa bo
 ![](https://github.com/MATF-RG18/RG106-spikes-3d/blob/master/screenshots/Screenshot2%20.png)
 
 ## 4. Objava:
-Dodati siljci i podesena boja svih objekata. Ipsravljen Score. Ostalo je podesiti funkciju koja se tice logike igre i premestiti funkcije i boje koje se koriste u zasebne foldere. 
+Dodati siljci i podesena boja svih objekata. Ipsravljen Score. Ostalo je podesiti funkciju koja se tice logike igre. 
 ![](https://github.com/MATF-RG18/RG106-spikes-3d/blob/master/screenshots/Screenshot3.png)
+
+## 5. Objava:
+Dodate animacije koje menjaju teren na svakih 100 ili 200 sakupljenih poena. Siljci se ubrzavaju na svakih 100 poena.
