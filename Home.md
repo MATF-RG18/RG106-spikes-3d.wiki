@@ -24,3 +24,4 @@ Dodati siljci i podesena boja svih objekata. Ipsravljen Score. Ostalo je podesit
 
 ## 5. Objava:
 Dodate animacije koje menjaju teren na svakih 100 ili 200 sakupljenih poena. Siljci se ubrzavaju na svakih 100 poena.
+![](https://github.com/MATF-RG18/RG106-spikes-3d/blob/master/screenshots/Screenshot%204.png)
